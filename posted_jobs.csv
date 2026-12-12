@@ -1,4 +1,86 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Product Security Engineer,Full-time,Bachelor's Degree,Less than 1 Year,الدار البيضاء سطات المغرب,Information Technology,2026-12-04,2027-03-12,"Join HPS: We’re Hiring! Are you passionate about technology and innovation? Are you ready to shape the future of electronic payments? If so, we invite you to join our dynamic team at HPS! Who are we? HPS is a constantly evolving multinational company and a global leader in electronic payments. Driven by excellence and innovation, we design and deliver high-performance solutions that power payment exosystems worldwide. Our diverse teams work on exciting, groundbreaking projects that are transforming the way we create, live, and share. Creating a global impact is what makes us unique: With offices around the world, we benefit from diversity and expertise in our daily operations. Present in 11 offices across all continents, we also offer attractive mobility opportunities across multiple business units. What we are looking for: We are looking for bright minds, technology pioneers, and passionate innovators who are ready to push boundaries and create a positive impact. Our career opportunities cover a wide range of fields, including: Product Security Engineer – Vulnerability Response (PSIRT)About the Role Our payment platforms are used by banks that scan every release with their own tools (Black Duck, Qualys, etc.) and send us the results, often hundreds of findings at a time. Our job is to tell them, quickly and with evidence, which ones really affect our product, which ones do not, and when the real ones will be fixed. We are looking for a Product Security Engineer to join our security team and contribute to our vulnerability response. You will be part of the technical point of contact for our customers' vulnerability questions, and the person who analyses each finding and advises on, or confirms, whether our product is affected. Our products range from classic 3-tier architectures to Java/Spring microservices running on Kubernetes and Amazon Web Services. Your Mission.
+
+• Turn customers' scan reports into clear, defensible answers in days, not weeks.
+
+• Assess and confirm whether each vulnerability really affects our product, and document why.
+
+• Own our vulnerability management platform (Dependency-Track) and the VEX statements we deliver with each release.
+
+• Make sure what is really affected gets fixed within our remediation deadlines (SLA), and keep customers informed. Key Responsibilities Customer vulnerability reports and questions (about 40% of the role)
+
+• Receive and analyse customers' scan reports (Black Duck, Qualys, Trivy, etc.) and reconcile them with our own SBOM and findings.
+
+• Answer customers with clear, evidence-based responses: affected / not affected, with justification, mitigation and fix plan.
+
+• Handle customer security questionnaires, CVE enquiries and follow-ups on their pentest findings.
+
+• Report our remediation status against the SLA to customers and to management. Applicability analysis and decisions (about 30%)
+
+• Triage findings from our own scanners (SCA, container scanning) and from customers: is the vulnerable code present, reachable and exploitable in our product, in its real configuration?
+
+• Read Java code and configurations to check whether a vulnerable class, method or feature is actually used.
+
+• Record decisions in Dependency-Track and produce VEX statements (affected / not affected, with justification).
+
+• Prioritise what must be fixed and hand clear, actionable tickets to the developers who perform the upgrades; follow them until closure.
+
+• Track vendor advisories and support lifecycles of our key components (e. g. Spring, Tomcat, base images) and flag upcoming risks early. Vulnerability management pipeline (about 15%)
+
+• Own the day-to-day running of our toolchain with the Dev Ops team: SBOM generation (Syft), scanning (Grype), Dependency-Track, VEX export.
+
+• Tune it to reduce false positives and manual work, and keep the release security gates accurate. Security testing (about 10%)
+
+• Periodically run targeted security tests on our APIs and UI (Burp Suite, OWASP ZAP).
+
+• Formal, full-scope penetration tests (e. g. annual or for certifications) are performed by other members of the security team or by external firms, not by this role. Process and continuous improvement (about 10%)
+
+• Maintain our vulnerability management process and remediation SLA documentation.
+
+• Turn recurring customer questions into reusable answers, advisories and documentation.
+
+• Work within the security team: critical decisions are reviewed by another team member, and independent testing is done by others in the team. Required Profile Experience
+
+• 3+ years in application security, vulnerability management or product security (PSIRT), ideally for a software vendor.
+
+• Experience dealing directly with customers on security topics; banking, payments or other regulated industries is a strong plus. Must-have Skills
+
+• Strong understanding of CVEs, CVSS, EPSS, vendor advisories and how scanners match vulnerabilities (and why they produce false positives).
+
+• Hands-on experience with SCA and container scanning tools (e. g. Black Duck, Snyk, Trivy, Grype, Dependency-Track).
+
+• Able to read Java/Spring code and build files (Gradle, Maven, npm) to assess whether a vulnerability is reachable.
+
+• Good knowledge of containers and Kubernetes basics.
+
+• Clear, precise written communication in English and French: you will write answers that go directly to banks' security teams. Nice-to-have
+
+• SBOM (Cyclone DX) and VEX.
+
+• SAST tools (Checkmarx or similar).
+
+• Hands-on web and API security testing (Burp Suite, OWASP ZAP).
+
+• CI/CD pipelines (Jenkins) and scripting (Python, Bash).
+
+• AWS security basics.
+
+• Knowledge of PCI Secure Software Standard / PCI Secure SLC, PCI DSS, NIST SSDF. Education
+
+• Degree in Computer Science, Software Engineering or Cybersecurity, or equivalent practical experience. What success looks like after 6 months
+
+• A customer scan report is answered in days, with a justified position on every finding.
+
+• Every release ships with an accurate VEX, and customers stop challenging the same findings twice.
+
+• Real vulnerabilities reach the developers as clear, prioritised tickets and are fixed within the SLA.
+
+• Management no longer needs to step in to answer customers' vulnerability questions.",http://www.hps-worldwide.com/careers,https://ma.linkedin.com/company/hps,HPS,https://media.licdn.com/dms/image/v2/C4D0BAQFCJYRO-BjwEw/company-logo_200_200/company-logo_200_200/0/1630528039224/hps_logo?e=2147483647&v=beta&t=zfSC69PhADSEyke7-yJEi3CGLbP_Do1KDe3NTuzWZB8,Retail & E-commerce,,,http://www.hps-worldwide.com,2023 Hightech Payment Systems. All rights reserved PowerCARD,"HPS is a multinational company and a leading provider of payment solutions and services for issuers, acquirers, card processors, independent sales organisations (ISOs), retailers, mobile network operators (MNOs), and national & regional switches around the world. 
+
+PowerCARD is HPS‘ comprehensive suite of solutions that covers the entire payment value chain by enabling innovative payments through its open platform that allows the processing of any transaction coming from any channel initiated by any means-of-payment. 
+
+PowerCARD is used by more than 500 institutions in over 95 countries. HPS has been listed on the Casablanca Stock Exchange since 2006 and has offices located in major business centres (Africa, Europe, Asia, Middle East).
+Phone: +971 4 390 0750",https://ma.linkedin.com/jobs/view/product-security-engineer-at-hps-4501341342,2027-03-12,
 Android Developer,Full-time,,3 - 5 Years,الرباط-سلا-القنيطرة الرباط المغرب,Information Technology,2026-07-15,2027-03-12,"Joining Cnexia is choosing to be part of an ambitious project that values Innovation, promotes Continuous Learning and enables all tech champions to fulfill their creative dreams. At Cnexia, we do more than support the clients of our world-class network and services. We develop innovative solutions and create original multiplatform media content. In fact, we’re revolutionizing how Canadians communicate on the web, interact with Mobile Apps or benefit from an AI-enhanced experience. Proud of our status as a fully owned Moroccan subsidiary of the largest Canadian Telecom company, we have been ceaselessly growing our team since 2021. With over 4800 employees, based in Rabat, Fez, and Casablanca. If you are ready for this challenge, we invite you to join a community that values bold ideas and professional growth all in an engaging multi-cultural world-class environment. We are searching for an Android developerfocused on the development and support of our Mobile apps, including Crave, CTV, Noovo, and a few others! Our developers work closely with Product Owners to develop specifications and make recommendations on the use of new and emerging technologies. Development, UAT and product support are all elements of this position. The right individual for this role will be a motivated and energetic developer and leader who takes initiative, enjoys finding solutions to a varying number of challenges, is detail-oriented and takes extreme pride in their work. As an Android Developer, you will be responsible for all things Android, including developing new features and maintaining the various Android applications we develop internally, as well as working with external agencies to ensure they adhere to our development guidelines. You will work alongside our other talented teams of engineers and designers to ensuring that our users' experience is as best as possible. Job Duties/Accountabilities Have a voice in the architectural definition and implementation of various key technology pieces Translate business requirements into technical design specifications Participate in the product definition phase, daily scrums, grooming sessions and story refining Implement robust unit tests, including edge cases, usability and general reliability Use git to create pull requests, review code and merge branches Collaborate with the team and participate in knowledge sharing The position requires including and implementing Agile Scrum development methodologies in every research, analysis, prototyping and interfaces development initiatives. Openly expose problems and turn them into learning and team bonding experience Qualifications Must have: Minimum 3 years of experience with Android development (Kotlin, Android SDK, Java)Deep understanding of Android SDK, performance, and optimization (ie. Async Tasks, Adapters, Fragments, Activities, Threading, etc.)Solid and demonstrable understanding of object-oriented design patterns and principles Strong understanding of mobile user interface guidelines and best practices Comfortable with integrating RESTful web APIs and JSONExperience with planning and writing technical documentation Superior problem solving and risk management skills Strong initiative, priority setting, and collaboration skills Nice To Have Experience with Kotlin Multi-Platform Experience with Jetpack Compose Experience with Graph QLExperience with i OS native development SQL and relationship database fundamentals Understanding of code obfuscation & encryption techniques Knowledge of Chromecast implementation and optimization.",https://quantrics.com/careers,https://ph.linkedin.com/company/nqxphilippines,NQX Philippines,https://media.licdn.com/dms/image/v2/D560BAQH0SEX61yWBJQ/company-logo_200_200/B56ZwAcXSNI4AI-/0/1769533962412?e=2147483647&v=beta&t=l0KeeEWZKg5OkOj2fXQkvAX0znp-mxlbefLg8knEXXE,,,,https://quantrics.com/,"Taytay, Rizal","In the Philippines, NQX is redefining customer experience by bringing together the expertise of a global leader and the passion of world-class Filipino talent. With roots in Canada and a strong hub in the Philippines, we are part of NQX’s 10,000-strong team that powers over 20 million customer interactions every year across more than 120 call types.
 
 At NQX, we don’t just handle interactions, we create meaningful connections that inspire trust, strengthen relationships, and build a more connected world.",https://ma.linkedin.com/jobs/view/android-developer-at-nqx-philippines-4498358100,2027-03-12,"١١٬٠٠٠٫٠٠ 
