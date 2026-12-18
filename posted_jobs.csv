@@ -1,4 +1,63 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Ingénieur sécurité (F/H) - Rabat,Full-time,,,منطقة الرباط الحضرية,Administration & Operations,2026-11-27,2027-03-18,"Poste : En tant que pilote infrastructure de bout en bout :
+
+• Vous êtes garant des engagements : de solution technique, de ressource et de délais pour la mise en œuvre des besoins clients.
+
+• Vous assurez l’accompagnement du client depuis le dépôt de la demande jusqu’à la recette technique.
+
+• Vous pilotez la demande et vous relancez les différents intervenants dans le processus
+
+• vous assurez avec le client la recette des flux et vous pilotez les investigations en cas de dysfonctionnement jusqu’à ce que le flux soit opérationnel.
+
+• vous prenez en charge les demandes de flux qui nous arrive via un workflow de demande de flux.
+
+• vous analysez les demandes, vous conseillez le client si son besoin n’est pas encore bien défini
+
+• vous vérifiez la cohérence de la demande par rapport à l’urbanisme de l’infrastructure et par rapport à la politique de sécurité.
+
+• Vous réalisez l’ingénierie du flux en définissant le chemin et les équipements traversés par le flux (routeurs, pare-feu, Revers Proxy, LB, VPN.),
+
+• vous préparez les demandes en indiquant les actions à réaliser pour que le flux soit correctement ouvert (flux, RP, LB)
+
+• vous transmettez les demandes vers les équipes de déploiement
+
+• vous investiguez sur les problèmes réseaux et sécurité (firewall, load balancer, proxy, routage)
+
+• vous validez la configuration des règles de sécurités pour les ouvertures de flux sur les Firewalls (Fortinet Fortigate, Juniper SRX,)
+
+• vous valider vérifier la configuration sur les Load Balancers (Radware Alteon,)
+
+• vous maintenez la base de connaissance des processus et des acteurs flux des autres entités d’Orange
+
+• Vous êtes garant de la roadmap et de la boucle d’amélioration continue des open-lists (flux pré-ouverts dans les pare-feu)
+
+• Vous capitalisez sur les projets menés en faisant évoluer si nécessaire les méthodologies de gestion de projet Profil recherché : De formation Bac +5 ayant une expérience significative dans le domaine de l’Architecture des solutions complexes et les rendre compréhensibles
+
+• Vous avez le gout pour la technique et vous aimez creuser des problèmes complexes.
+
+• Vous maitrisez les protocoles réseaux TCP / UDP (DHCP, http, DNS, SSH)
+
+• Vous maitrisez les composants des domaines suivants : réseau et sécurité
+
+• Vous êtes reconnu(e) pour votre sens du dialogue, votre capacité à travailler en équipe et en transverse.
+
+• Vous avez un bon relationnel et vous êtes apte à piloter des ponts d’investigation.
+
+• Vous êtes créatif et force de proposition.
+
+• Vous êtes orienté résultat et qualité au service du client.
+
+• Vous prenez en considération les exigences de sécurité.
+
+• Vous avez un bon niveau de français pour tenir une conversation technique, expliquer et vulgariser au client.",https://www.sofrecom.com/fr,https://ma.linkedin.com/company/sofrecom-maroc,Sofrecom Maroc,https://media.licdn.com/dms/image/v2/D4D0BAQEDUXy_s0nk_g/company-logo_200_200/company-logo_200_200/0/1711535701567/sofrecom_maroc_logo?e=2147483647&v=beta&t=QC-jS2acWCdScDWDYImZjFemC-XSHiGngmQkfpngeRk,,,,https://www.sofrecom.com/fr,,"Filiale du groupe Orange, Sofrecom est une société de conseil et d’ingénierie spécialisée dans les télécommunications. Nous accompagnons nos clients dans leur transformation numérique, en les aidant à anticiper les évolutions technologiques, adapter leurs activités, moderniser leurs organisations et développer des solutions durables et performantes.
+Avec plus de 3 000 consultant(e)s et expert(e)s issus de 34 nationalités et répartis sur 9 implantations dans le monde, Sofrecom s’appuie sur la richesse des parcours et des talents pour stimuler l’innovation et viser l’excellence.
+ 
+Notre culture d’entreprise valorise un environnement inclusif, diversifié et équitable, où chaque personne est encouragée à s’épanouir pleinement. Nous favorisons l’intégration des jeunes talents, soutenons l’évolution des collaboratrices et collaborateurs expérimentés, et promouvons l’égalité professionnelle pour toutes et tous. Nous nous engageons également à créer des conditions propices à la pleine participation des personnes en situation de handicap. Ainsi, chacune peut développer ses compétences, contribuer activement et progresser dans sa carrière, dans un cadre bienveillant, stimulant et respectueux de la diversité.
+ 
+Rejoindre Sofrecom, c’est participer à des projets passionnants, explorer des parcours variés et évoluer dans un environnement qui valorise vos idées, vos compétences et vos ambitions.
+Postulez dès maintenant et intégrez un lieu où chacun peut s’exprimer librement et trouver sa place.
+ 
+Ensemble, nous contribuons au développement du numérique dans le monde !",https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-s%C3%A9curit%C3%A9-f-h-rabat-at-sofrecom-maroc-4504132718,2027-03-18,
 Développeur Java / Angular H/F,Full-time,,,الدار البيضاء سطات المشور الدار البيضاء المغرب,Information Technology,2026-12-10,2027-03-18,"We Elevate. Digitally. SQLI, leader européen de l’expérience client et de la transformation digitale, accompagne les grandes marques internationales dans la création de valeur grâce à la technologie et à l’innovation digitale. De la stratégie au déploiement des solutions, nous concevons des architectures robustes et des expériences digitales performantes, en combinant expertises technologiques, méthodologies éprouvées et innovation. Présents dans 12 pays avec plus de 2 200 collaborateurs, nous recrutons des talents qui partagent nos valeurs : Creative spirit, Commitment, Forward thinking. Description du poste La Digital Factory Supply Chain conçoit et développe les services digitaux pour l’ensemble del’approvisionnement, de la commande automatique en magasin à la gestion des fournisseurs, de lapréparation en entrepôt au transport vers les points de vente, en exploitant les technologies avancées, la data, le machine learning et l’intelligence artificielle pour maximiser la valeur des initiatives. Intégré(e) dans les équipes DF Supply le/la consultant(e) aura pour mission de développer etmaintenir les applications web et les APIs qui permettent le paramétrage et l'optimisation descommandes magasins automatiques, en utilisant les technologies Angular et Java Spring Boot. Il/elle sera en charge de la conception, du développement, des tests et de la mise en production desapplications autours du déstockage des entrepôts, en respectant les normes de qualité et lesbonnes pratiques de développement. Qualifications Must Have : Concevoir, développer et maintenir des applications robustes et scalables avec Java, Spring Boot et Angular Contribuer à l’amélioration continue de la qualité du produit et des pratiques dedéveloppement Assurer la maintenance et l’évolution des applications existantes Nice to Have : Architecturer des solutions microservices et event-driven Gérer les bases de données relationnelles et orientées document Appliquer les principes Dev Ops notamment CI/CD Utiliser le versionning avec Git Intégrer les principes de craftsmanship et les bonnes pratiques telles que SOLID, YAGNI et lacouverture de tests avec Sonar Utilisation des outils Générative AI de manière régulière Participer à toutes les phases du cycle logiciel de la conception à la mise en production et aurun Adopter les méthodes agiles notamment Scrum Connaissance de operaton/camunda (gestion de moteur de workflow bpmn )Informations supplémentaires MÉTHODES, ORGANISATIONS ET INTERACTIONS : Communiquer clairement et efficacement à l’écrit et à l’oral en français pour des interactionsfluides avec le métier et les équipes Analyser les situations et proposer des solutions adaptées tout en identifiant les axesd’amélioration Respecter les délais tout en maintenant des standards élevés de qualité et d’excellence Collaborer activement avec les membres de l’équipe, partager les connaissances et favoriserun esprit collectif pour atteindre les objectifs communs Appliquer un esprit d’amélioration continue pour optimiser les pratiques et les résultats RÉFÉRENCES : Les éléments suivants seront particulièrement appréciés dans le cadre de la prestation : Formation Bac+5 (école d’ingénieur ou université) orientée informatique, ou expérienceéquivalente Expérience de plus de 7 ans en Développement Fullstack Java / Angular (dominante Back). Une expérience dans le secteur du retail / grande distribution constituerait un avantage.",http://www.sqli.com/careers,https://fr.linkedin.com/company/sqli,SQLI,https://media.licdn.com/dms/image/v2/D4E0BAQEqjnRzMNaX5g/company-logo_200_200/B4EZUnhpTTH0AM-/0/1740124886600/sqli_logo?e=2147483647&v=beta&t=I5-2smadYqwRfd0o81GcCGU222I0fgnRZ5L5ORJo1P4,,,Société civile/Société commerciale/Autres types de sociétés,http://www.sqli.com,,"As leading European customer experience and digital transformation services group, SQLI empowers international brands to generate value through digital innovation. We craft engaging experiences by combining cutting-edge technology, proven methodologies, and deep technological expertise. At every stage, AI is embedded as a core driver of value—enhancing insights, automation, personalization, and scalability. From strategy to deployment, we design and build robust, high-performing architectures that enhance agility, boost efficiency, and drive sustainable business growth. What sets us apart? A unique mix of cross-disciplinary talent, global delivery strength, and an obsession with client outcomes.
  
 We Elevate. Digitally.",https://ma.linkedin.com/jobs/view/d%C3%A9veloppeur-java-angular-h-f-at-sqli-4434703627,2027-03-18,
